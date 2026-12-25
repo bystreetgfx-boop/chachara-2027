@@ -82,7 +82,7 @@ const cal=[];{const g=G('cal');['ENE','FEB','MAR','ABR','MAY','JUN','JUL','AGO',
 {const g=G('tiers');for(let i=0;i<5;i++)add(g,box,i%2?conc2:conc,0,(i+1)*.35-.35,-i*2.1,17,(i+1)*.7-.02,2.1);g.children[0].visible=false}
 // tomas
 const SK={noche:['#160109','#6d0b28','#ff9db0',1.3,1.9],dia:['#e5173f','#ffb45c','#fff3d0',2,3],tarde:['#a80d30','#ff6a3d','#ffd9a0',1.9,2.8]};
-let T=0,asp=1,sel=-1,yaw=0,pitch=0;const look=V(0,0,0),wide=()=>asp<1?mix(1.75,1,cl((asp-.45)/.55)):1;
+let T=0,asp=1,sel=-1,yaw=0,pitch=0;const look=V(0,0,0),wide=()=>asp<1?mix(1.75,1,cl((asp-.45)/.55)):mix(1.42,1,cl((asp-1)/.65));
 const shot=(p,q,k)=>{const f=wide();look.set(...q);cam.position.set(q[0]+(p[0]-q[0])*f,q[1]+(p[1]-q[1])*f,q[2]+(p[2]-q[2])*f);if(k)cam.position.applyAxisAngle(V(0,1,0),k);cam.up.set(0,1,0);cam.lookAt(look)};
 const mood=(n)=>{const m=SK[n];sky.uniforms.a.value.set(m[0]);sky.uniforms.b.value.set(m[1]);S.fog.color.set(m[1]);sun.color.set(m[2]);hemi.intensity=m[3];sun.intensity=m[4];disc.visible=n!='noche';moon.visible=n=='noche';gM.color.set(n=='noche'?'#a4475c':'#f0a58c')};
 const slot=i=>{const n=asp<1?4:7,r=floor(i/n),c=i%n,cnt=min(n,19-r*n);return[(c-(cnt-1)/2)*(asp<1?2.15:2.35),r*.7,-r*2.1]};
