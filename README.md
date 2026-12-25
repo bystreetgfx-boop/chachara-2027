@@ -1,3 +1,7 @@
-# Cháchara 2027
+# Cháchara Wrapped 2026
 
-Corto en 3D hecho con Three.js. Abre `index.html` o la web de GitHub Pages.
+Web 3D interactiva hecha con Three.js.
+
+- `index.html`: página y estilos
+- `src/`: código fuente
+- `app.js`: código empaquetado (`npm i three@0.160.0 esbuild && sh build.sh`)

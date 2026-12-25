@@ -1,0 +1,30 @@
+const WHO=[
+['Mc Ortega','#e5173f','Volverá a pasar de 16.000 mensajes. En agosto pedirá perdón. En septiembre, más.'],
+['Franco','#1d6ff2','Contestará a una mención antes de que se la manden.'],
+['Kalar','#ff7a00','Ganará un debate entero contra sí mismo. «Vrd», se dirá.'],
+['Nacho','#14b8c4','Una ráfaga de 48 mensajes tumbará el móvil de alguien.'],
+['Pablo Z.','#3b2a8c','Dormirá antes de medianoche. Una vez. En marzo.'],
+['.','#111111','Le mencionarán 100 veces y seguirá siendo un punto.'],
+['Navas','#ffd60a','Se irá cuatro veces y volverá cinco. Nadie sabrá explicar la quinta.'],
+['borbo','#ff5fa2','Gastará el emoji 😂. Tendrán que fabricar otro.'],
+['Nanero','#8bc34a','Hará 500 preguntas y alguien le contestará a una. Fua.'],
+['Whanta','#a0522d','Contará una historia tan larga que saldrá por temporadas.'],
+['Desi','#ff3bd0','Volverá al grupo solo para mandar 🤣. Y harán falta los 883.'],
+['KiddBlack','#444444','Dirá «okay» por decimotercera vez. Será histórico.'],
+['Perse','#00a878','Escribirá un mensaje de cuatro palabras. Kebien.'],
+['Jorge GORDISIMO','#c0c6cc','Contestará en diciembre a lo de enero. Sin picarse.'],
+['Milpa','#6b8e23','Mandará su primer sticker del año. Pedirá disculpas por escrito.'],
+['Co Ñete.','#ff4d2e','Primer mensaje de 2027, otra vez a las 00:05.'],
+['Jasa','#d4a017','Volverá con un solo mensaje. Serán tres folios.'],
+['Klein','#5bc0eb','Reaparecerá una madrugada, dirá «alguien?» y se irá.'],
+['kabee','#9b5de5','De fichaje de invierno a titular indiscutible.']];
+const SC=[
+[7.5,'Feliz 2027, momias','Son las 00:05 y Co Ñete. ya ha felicitado el año. El skate, lleno.'],
+[7.5,'Mc Ortega abre el grupo y no lo cierra','Predicción para todo el año: otros 16.589 mensajes. Más de los que caben en el skate.'],
+[8,'Navas se va del grupo','Y vuelve. Y se va. Cuatro portazos en 2026, y la puerta ya pide vacaciones.'],
+[8,'«Salimos en na»','Verano. Navas, Kalar, borbo y Franco en un carro. Llegarán tres horas después.'],
+[9,'La batalla del año: Franco contra Kalar','Franco contesta en 3 minutos y medio. Kalar se contesta solo.'],
+[8,'Noche de skate','Nacho suelta la ráfaga, KiddBlack dice «okay» y Pablo Z. no piensa dormir.'],
+[8.5,'Jorge GORDISIMO contesta por fin','Diciembre de 2027. Responde a la mención de Navidad de 2026.'],
+[9,'Los 19, un año más','A este ritmo serán 80.891 mensajes en 2027. Toca una momia para ver su profecía.']];
+const ST=[0];SC.forEach((s,i)=>ST.push(ST[i]+s[0]));const END=ST[8];
